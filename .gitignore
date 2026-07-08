@@ -1,0 +1,42 @@
+# Python runtime artifacts
+__pycache__/
+*.py[cod]
+*.pyo
+.python-version
+
+# Local IDE/editor files
+.vs/
+.vscode/
+.idea/
+
+# Generated analysis reports and collector output
+analysis_output/
+analysis_output_test/
+collector_output/
+collector_output_test/
+
+# Local data warehouse and temporary storage
+_tmp_dataStorage/
+*.db
+*.db-shm
+*.db-wal
+*.sqlite
+*.sqlite3
+
+# Logs
+*.log
+
+# Local workbook/data inputs with private portfolio information
+stock.xlsm
+thesis_input.json
+~$*.xls*
+
+# Temporary test files
+tmp_*
+sample.txt
+
+# Environment and secrets
+.env
+.env.*
+*.key
+*.pem
